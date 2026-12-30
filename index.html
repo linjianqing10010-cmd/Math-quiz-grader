@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="same-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self'; worker-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Math Quiz Grader</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="shell.css?b3bee1c358e1">
+<script src="shell.js?b3bee1c358e1" type="module"></script>
+</head>
+<body>
+<iframe id="app" title="Math Quiz Grader" hidden></iframe>
+<main id="cover" role="status">
+<h1 id="title">Math Quiz Grader</h1>
+<p id="message">Starting. The first time takes about a minute, because the page downloads about 30 MB.</p>
+<progress id="bar"></progress>
+<p id="detail"></p>
+<noscript>This page needs JavaScript.</noscript>
+</main>
+</body>
+</html>
