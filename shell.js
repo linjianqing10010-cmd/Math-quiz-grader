@@ -94,7 +94,7 @@ async function main() {
   if (!mine) stop("The app is open in another tab", "Use that tab, or close it and load this page again.");
   await serviceWorker();
   navigator.storage?.persist?.();
-  worker = new Worker("worker.js?b3bee1c358e1", {type: "module"});
+  worker = new Worker("worker.js?2d482f1477ac", {type: "module"});
   worker.onmessage = fromWorker;
   worker.onerror = event => fromWorker({data: {type: "failed", text: event.message || "The app could not start."}});
   worker.postMessage({type: "start", root: new URL("app", base).pathname});
