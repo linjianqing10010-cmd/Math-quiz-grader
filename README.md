@@ -12,6 +12,10 @@ Helps a math teacher grade handwritten quizzes and tests from one scan of the wh
 - Use one tab at a time, and not a private window.
 - Everybody with the link can open an empty copy of the app. They cannot see your classes.
 
+## Chrome helper (desktop app only)
+
+`chrome-helper` holds a small Chrome extension for the desktop version of Math Quiz Grader. It opens the Gemini chats for a class, adds the pictures, sends them and brings the replies back. It talks only to the desktop app on the same computer and to Gemini. **It does not work with this web version.** The desktop app shows how to install it on the Gemini page of a class.
+
 ## How it is made
 
 It is a static website. The same Python code as the desktop version runs inside the browser with Pyodide. `app.zip` holds that code, `packages` holds the libraries it uses, and `pyodide` holds Python itself. See `NOTICES.md` for their licenses.

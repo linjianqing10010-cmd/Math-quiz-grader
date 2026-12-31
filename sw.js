@@ -1,5 +1,5 @@
 // Sends every address under app/ to the open page, where the app runs. Nothing under app/ ever goes to a server.
-const BUILD = "2d482f1477ac";
+const BUILD = "28c1adf49dd1";
 const scope = new URL(self.registration.scope);
 const appPath = scope.pathname + "app/";
 
