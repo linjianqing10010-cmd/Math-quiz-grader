@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Math Quiz Grader helper",
+  "version": "1.1",
+  "description": "Runs a class in Gemini for the Math Quiz Grader app on this computer. It talks only to that app and to Gemini.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*", "https://gemini.google.com/*"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [
+    {"matches": ["http://127.0.0.1/classes/*"], "js": ["app_page.js"]},
+    {"matches": ["https://gemini.google.com/*"], "js": ["gemini_page.js"]}
+  ]
+}
